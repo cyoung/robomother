@@ -1,0 +1,6 @@
+# pull_inbox.py uses only the Python standard library (imaplib, email,
+# argparse, json, pathlib, etc.) — no third-party packages required.
+#
+# Python 3.10+ recommended (the script uses PEP 604 "X | None" type hints).
+#
+# Add dependencies below as future RoboMother scripts need them.

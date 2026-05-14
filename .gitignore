@@ -1,0 +1,13 @@
+# Exported mail (handled by OpenClaw)
+inbox/
+state.json
+state.json.tmp
+
+# Local env
+.env
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
